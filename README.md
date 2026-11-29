@@ -20,6 +20,13 @@ Einstein-Net: Modelling Black Holes using Error-Bounded Neural Networks
 Notebook: Einstein\_Net\_Modelling\_Black\_Holes\_using\_Error-Bounded\_Neural\_Networks.ipynb
 
 
+2. Error-Bounded Initial Data for Binary Black Holes
+
+Einstein-Net: Error-Bounded Initial Data for Binary Black Holes
+
+Notebook: einstein_net_binary_family_A.ipynb
+
+
 ## Reproducibility
 
 Every paper folder contains the executed notebooks, the scripts that produced the trained weights
@@ -28,7 +35,8 @@ runs are deterministic from their seeds, and the commands are listed in that fol
 
 ## Citing
 
-1. H. Ugail, Einstein-Net: Modelling Black Holes using Error-Bounded Neural Networks, 2026, Under Review
+1. H. Ugail, Einstein-Net: Modelling Black Holes using Error-Bounded Neural Networks, 2026, https://doi.org/10.21203/rs.3.rs-11776989/v1
+2. H. Ugail, Einstein-Net: Error-Bounded Initial Data for Binary Black Holes, 2026, Under Review
 
 
 
