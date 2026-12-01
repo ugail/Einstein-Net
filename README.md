@@ -36,7 +36,8 @@ runs are deterministic from their seeds, and the commands are listed in that fol
 ## Citing
 
 1. H. Ugail, Einstein-Net: Modelling Black Holes using Error-Bounded Neural Networks, 2026, https://doi.org/10.21203/rs.3.rs-11776989/v1
-2. H. Ugail, Einstein-Net: Error-Bounded Initial Data for Binary Black Holes, 2026, Under Review
+2. H. Ugail, Einstein-Net: Error-Bounded Initial Data for Binary Black Holes, 2026, https://doi.org/10.21203/rs.3.rs-11914564/v1
+   
 
 
 
